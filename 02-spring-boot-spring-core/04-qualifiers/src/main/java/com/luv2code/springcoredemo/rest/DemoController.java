@@ -13,7 +13,7 @@ public class DemoController {
     private Coach myCoach;
 
     @Autowired
-    public DemoController(@Qualifier("trackCoach") Coach theCoach){
+    public DemoController(@Qualifier("cricketcoach") Coach theCoach){
         myCoach = theCoach;
     }
     @GetMapping("/dailyworkout")
