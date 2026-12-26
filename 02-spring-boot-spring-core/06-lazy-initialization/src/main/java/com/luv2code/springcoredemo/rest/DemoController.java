@@ -14,6 +14,7 @@ public class DemoController {
 
     @Autowired
     public DemoController(@Qualifier("cricketcoach") Coach theCoach){
+        System.out.println("In constructor: " + getClass().getSimpleName());
         myCoach = theCoach;
     }
     @GetMapping("/dailyworkout")
